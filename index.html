@@ -4,14 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>David Mthembu | Creative Director & Kreative Klepto</title>
+    <!-- Google Fonts for High-Fashion Editorial Look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
     <style>
         :root {
-            --bg-color: #0b0c10;
-            --card-bg: #1f2833;
-            --accent-gold: #c5a059;
-            --text-main: #edf5e1;
-            --text-muted: #c5c6c7;
-            --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --bg-dark: #0a0a0a;
+            --bg-card: #121212;
+            --text-gold: #d4af37;
+            --text-gold-italic: #e5c158;
+            --text-white: #f5f5f7;
+            --text-muted: #888888;
+            --border-dark: #222222;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, sans-serif;
         }
 
         * {
@@ -21,292 +29,216 @@
         }
 
         body {
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            font-family: var(--font-main);
-            line-height: 1.6;
-            padding: 0 20px;
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            font-family: var(--font-sans);
+            line-height: 1.7;
+            padding: 0 5vw;
+            -webkit-font-smoothing: antialiased;
         }
 
-        header {
-            max-width: 1100px;
-            margin: 60px auto 40px auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-end;
-            border-bottom: 1px solid #333;
-            padding-bottom: 30px;
-        }
-
-        .title-area h1 {
-            font-size: 3rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            color: var(--text-main);
-        }
-
-        .title-area h2 {
-            font-size: 1.2rem;
-            color: var(--accent-gold);
-            font-weight: 400;
-            margin-top: 5px;
-        }
-
-        .contact-links a {
-            color: var(--text-muted);
-            text-decoration: none;
-            margin-left: 20px;
-            font-size: 0.95rem;
-            transition: color 0.3s;
-        }
-
-        .contact-links a:hover {
-            color: var(--accent-gold);
-        }
-
-        .container {
-            max-width: 1100px;
+        .wrapper {
+            max-width: 1200px;
             margin: 0 auto;
         }
 
-        .manifesto {
-            background-color: var(--card-bg);
-            border-left: 4px solid var(--accent-gold);
-            padding: 30px;
-            border-radius: 4px;
-            margin-bottom: 50px;
+        /* HERO SECTION */
+        .hero {
+            padding: 120px 0 80px 0;
+            border-bottom: 1px solid var(--border-dark);
         }
 
-        .manifesto p {
-            font-size: 1.25rem;
-            font-weight: 300;
-            color: #fff;
-        }
-
-        .section-title {
-            font-size: 1.5rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 25px;
-            color: var(--accent-gold);
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 25px;
-            margin-bottom: 60px;
-        }
-
-        .card {
-            background: #141821;
-            border: 1px solid #282c37;
-            border-radius: 8px;
-            overflow: hidden;
-            transition: transform 0.3s, border-color 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            border-color: var(--accent-gold);
-        }
-
-        .card-img {
-            width: 100%;
-            height: 200px;
-            background-color: #222;
-            object-fit: cover;
-        }
-
-        .card-body {
-            padding: 20px;
-        }
-
-        .card-body h3 {
-            font-size: 1.2rem;
-            margin-bottom: 8px;
-        }
-
-        .card-body p {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            margin-bottom: 15px;
-        }
-
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .tag {
-            background: #232936;
-            color: var(--accent-gold);
-            padding: 3px 10px;
-            border-radius: 12px;
+        .eyebrow {
             font-size: 0.75rem;
             text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
         }
 
-        .skills-list {
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.8rem, 6vw, 4.8rem);
+            font-weight: 600;
+            line-height: 1.1;
+            margin-bottom: 30px;
+        }
+
+        .hero-title em {
+            font-style: italic;
+            color: var(--text-gold-italic);
+            font-weight: 400;
+        }
+
+        .hero-sub {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            font-weight: 300;
+        }
+
+        /* METHODOLOGY SECTION */
+        .section {
+            padding: 100px 0;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .method-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .method-card {
+            border-top: 1px solid var(--border-dark);
+            padding-top: 25px;
+        }
+
+        .method-tag {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-gold);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .method-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .method-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 300;
+        }
+
+        /* PROFILE SECTION */
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            height: auto;
+            filter: grayscale(100%);
+            border: 1px solid var(--border-dark);
+        }
+
+        .bio-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .contacts {
+            margin-top: 30px;
             display: flex;
-            flex-wrap: wrap;
+            flex-direction: column;
             gap: 12px;
-            margin-bottom: 60px;
         }
 
-        .skill-chip {
-            border: 1px solid var(--accent-gold);
-            padding: 8px 16px;
-            border-radius: 20px;
-            font-size: 0.85rem;
+        .contacts a {
+            color: var(--text-gold);
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: opacity 0.3s;
+        }
+
+        .contacts a:hover {
+            opacity: 0.7;
         }
 
         footer {
-            max-width: 1100px;
-            margin: 60px auto 40px auto;
+            padding: 60px 0;
             text-align: center;
-            border-top: 1px solid #333;
-            padding-top: 30px;
-            color: var(--text-muted);
-            font-size: 0.85rem;
+            font-family: var(--font-serif);
+            color: var(--text-gold-italic);
+            font-size: 1.2rem;
+            font-style: italic;
         }
 
-        @media (max-width: 768px) {
-            header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 20px;
-            }
-            .contact-links a {
-                margin-left: 0;
-                margin-right: 15px;
+        @media (max-width: 850px) {
+            .method-grid, .profile-grid {
+                grid-template-columns: 1fr;
             }
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <div class="title-area">
-            <h1>David Mthembu</h1>
-            <h2>Creative Director // Brand Strategist</h2>
-        </div>
-        <div class="contact-links">
-            <a href="mailto:dave.mthembu@gmail.com">Email</a>
-            <a href="https://linkedin.com/in/david-mthembu-110341b/" target="_blank">LinkedIn</a>
-            <a href="https://davemthembu.myportfolio.com/" target="_blank">Portfolio Link</a>
-        </div>
-    </header>
+    <div class="wrapper">
 
-    <main class="container">
-
-        <!-- KREATIVE KLEPTO MANIFESTO SECTION -->
-        <section class="manifesto">
-            <p>"I am an award-winning Creative Director and 'Kreative Klepto' who thrives on the ground—finding the undeniable creative magic that lives between the glossy streets of Sandton, the chaotic energy of a taxi ride, and the raw hustle of local spaza shops. My expertise lies in capturing these deeply grounded insights and translating them into compelling stories that last—building high-impact, multi-channel strategies that cut through the noise and connect genuinely with real people."</p>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <p class="eyebrow">Methodology</p>
+            <h1 class="hero-title">A selfish kleptomaniac. <em>I simply cannot stop.</em></h1>
+            <p class="hero-sub">I am an award-winning Creative Director and "Kreative Klepto" who thrives on the ground—finding the undeniable creative magic that lives between the glossy streets of Sandton, the chaotic energy of a taxi ride, and the raw hustle of local spaza shops.</p>
         </section>
 
-        <!-- CORE COMPETENCIES FOR ATS AI SCANNING -->
-        <h3 class="section-title">Core Competencies & AI Workflows</h3>
-        <div class="skills-list">
-            <span class="skill-chip">360° Integrated Campaigns</span>
-            <span class="skill-chip">Creative Direction & Art Direction</span>
-            <span class="skill-chip">Brand Custodianship & Strategy</span>
-            <span class="skill-chip">AI Content Generation Workflows</span>
-            <span class="skill-chip">Team Mentorship & Leadership</span>
-            <span class="skill-chip">Film & Photo Shoot Direction</span>
-            <span class="skill-chip">Agency Pitch Winning</span>
-        </div>
+        <!-- METHODOLOGY THREE-COLUMN SECTION -->
+        <section class="section">
+            <div class="method-grid">
+                
+                <div class="method-card">
+                    <span class="method-tag">&laquo; STEAL &raquo;</span>
+                    <h3>Local Insights</h3>
+                    <p>From the street-smart wisdom of a mama running a spaza shop to the unfiltered realities of Sandton. These stolen truths form the bedrock of creative strategy.</p>
+                </div>
 
-        <!-- SELECTED WORK GRID -->
-        <h3 class="section-title">Selected Case Studies & Brand Experience</h3>
-        <div class="grid">
+                <div class="method-card">
+                    <span class="method-tag">&laquo; DISTILL &raquo;</span>
+                    <h3>Cultural Energy</h3>
+                    <p>Raw cultural pulse transformed into impactful narratives. Fusing high-craft visual storytelling with modern AI content production pipelines.</p>
+                </div>
 
-            <!-- Card 1 -->
-            <div class="card">
-                <div class="card-body">
-                    <h3>Chicken Licken</h3>
-                    <p>Culture-shaping narratives and narrative transformations that earned national acclaim and top-tier industry awards.</p>
-                    <div class="tags">
-                        <span class="tag">Joe Public</span>
-                        <span class="tag">Award Winning</span>
-                        <span class="tag">Integrated</span>
+                <div class="method-card">
+                    <span class="method-tag">&laquo; SELL &raquo;</span>
+                    <h3>Brand Fame</h3>
+                    <p>Building high-impact, multi-channel strategies that cut through the noise and deliver measurable business ROI for iconic brands.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- GET IN TOUCH / PROFILE SECTION -->
+        <section class="section">
+            <div class="profile-grid">
+                <div>
+                    <!-- Replace image src with your photo link when ready -->
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="David Mthembu" class="profile-img">
+                </div>
+                <div>
+                    <p class="eyebrow">Get In Touch</p>
+                    <h2 class="hero-title" style="font-size: 2.8rem; margin-bottom: 20px;">David Mthembu</h2>
+                    <p class="eyebrow" style="color: var(--text-gold); margin-bottom: 20px;">Award-Winning Creative Director — Grey South Africa</p>
+
+                    <p class="bio-text">An award-winning Creative Director with 20 years of agency experience leading high-performing teams, shaping iconic brands, and delivering culture-shaping 360° integrated campaigns.</p>
+                    <p class="bio-text">Extensive experience leading campaigns for Chicken Licken, Burger King, Heineken, Volvo, and Telkom across top agencies including Grey, Ogilvy, Joe Public, and DDB South Africa.</p>
+
+                    <div class="contacts">
+                        <a href="mailto:dave.mthembu@gmail.com">⚡ dave.mthembu@gmail.com</a>
+                        <a href="https://linkedin.com/in/david-mthembu-110341b/" target="_blank">↳ LinkedIn</a>
+                        <a href="https://davemthembu.myportfolio.com/" target="_blank">↳ Portfolio</a>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Card 2 -->
-            <div class="card">
-                <div class="card-body">
-                    <h3>Burger King</h3>
-                    <p>360° campaign execution, brand strategy, and multi-channel asset direction to increase footfall and local engagement.</p>
-                    <div class="tags">
-                        <span class="tag">Grey / VML</span>
-                        <span class="tag">Retail</span>
-                        <span class="tag">Creative Direction</span>
-                    </div>
-                </div>
-            </div>
+        <footer>
+            "Let's create tonight."
+        </footer>
 
-            <!-- Card 3 -->
-            <div class="card">
-                <div class="card-body">
-                    <h3>Heineken & Volvo</h3>
-                    <p>High-craft visual storytelling, global brand alignment, and multi-platform promotional launches.</p>
-                    <div class="tags">
-                        <span class="tag">Grey / VML</span>
-                        <span class="tag">Global Brands</span>
-                        <span class="tag">Brand Strategy</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 4 -->
-            <div class="card">
-                <div class="card-body">
-                    <h3>Telkom</h3>
-                    <p>Led creative teams of 4+ across major telecommunications brand campaigns and national retail rollouts.</p>
-                    <div class="tags">
-                        <span class="tag">Y&R / DraftFCB</span>
-                        <span class="tag">Telecoms</span>
-                        <span class="tag">Group Head</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 5 -->
-            <div class="card">
-                <div class="card-body">
-                    <h3>Castle Lager</h3>
-                    <p>Developed sports, culture, and entertainment storytelling content for iconic local audience connection.</p>
-                    <div class="tags">
-                        <span class="tag">Ogilvy Cape Town</span>
-                        <span class="tag">Culture</span>
-                        <span class="tag">Strategy</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 6 -->
-            <div class="card">
-                <div class="card-body">
-                    <h3>Twin Saver 2ply</h3>
-                    <p>Conceptualized and won agency's first flagship commercial account during independent agency era.</p>
-                    <div class="tags">
-                        <span class="tag">Sicario Agency</span>
-                        <span class="tag">Co-Founder</span>
-                        <span class="tag">Pitch Win</span>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-    </main>
-
-    <footer>
-        <p>© 2026 David Mthembu // Built for High-Impact Creative Strategy & AI Innovation.</p>
-    </footer>
+    </div>
 
 </body>
 </html>
